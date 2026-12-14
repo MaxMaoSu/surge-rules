@@ -1,0 +1,82 @@
+# 规则集清单。新增或删除规则集只改这里。
+# url 使用 {meta} / {clash-rules} 占位符，对应下方 upstream。
+upstream:
+  meta: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta
+
+rulesets:
+  - name: private
+    kind: domain
+    min_entries: 50
+    url: "{meta}/geo/geosite/private.yaml"
+
+  - name: apple
+    kind: domain
+    min_entries: 500
+    url: "{meta}/geo/geosite/apple.yaml"
+
+  - name: apple-cidr
+    kind: ip
+    no_resolve: true
+    min_entries: 2
+    url: "{meta}/geo-lite/geoip/apple.yaml"
+
+  - name: google-fcm
+    kind: domain
+    min_entries: 5
+    url: "{meta}/geo/geosite/googlefcm.yaml"
+
+  - name: google-cn
+    kind: domain
+    min_entries: 20
+    url: "{meta}/geo/geosite/google@cn.yaml"
+
+  - name: microsoft
+    kind: domain
+    min_entries: 200
+    url: "{meta}/geo-lite/geosite/microsoft.yaml"
+
+  - name: game-download
+    kind: domain
+    min_entries: 100
+    url: "{meta}/geo/geosite/category-game-platforms-download.yaml"
+
+  - name: spotify
+    kind: domain
+    min_entries: 10
+    url: "{meta}/geo/geosite/spotify.yaml"
+
+  - name: openai
+    kind: domain
+    min_entries: 10
+    url: "{meta}/geo/geosite/openai.yaml"
+
+  - name: anthropic
+    kind: domain
+    min_entries: 10
+    url: "{meta}/geo/geosite/anthropic.yaml"
+
+  - name: gfw
+    kind: domain
+    min_entries: 1000
+    url: "{meta}/geo/geosite/gfw.yaml"
+
+  - name: telegram-cidr
+    kind: ip
+    no_resolve: true
+    min_entries: 5
+    url: "{meta}/geo/geoip/telegram.yaml"
+
+  - name: tld-not-cn
+    kind: domain
+    min_entries: 300
+    url: "{meta}/geo/geosite/tld-!cn.yaml"
+
+  - name: private-cidr
+    kind: ip
+    min_entries: 10
+    url: "{meta}/geo/geoip/private.yaml"
+
+  - name: cn-cidr
+    kind: ip
+    min_entries: 2000
+    url: "{meta}/geo/geoip/cn.yaml"

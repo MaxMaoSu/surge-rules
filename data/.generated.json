@@ -1,0 +1,19 @@
+{
+  "files": [
+    "domain-set/anthropic.txt",
+    "domain-set/apple.txt",
+    "domain-set/game-download.txt",
+    "domain-set/gfw.txt",
+    "domain-set/google-cn.txt",
+    "domain-set/google-fcm.txt",
+    "domain-set/microsoft.txt",
+    "domain-set/openai.txt",
+    "domain-set/private.txt",
+    "domain-set/spotify.txt",
+    "domain-set/tld-not-cn.txt",
+    "ruleset/apple-cidr.txt",
+    "ruleset/cn-cidr.txt",
+    "ruleset/private-cidr.txt",
+    "ruleset/telegram-cidr.txt"
+  ]
+}
